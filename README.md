@@ -64,6 +64,5 @@ This project analyzes an e-commerce sales dataset to uncover business insights u
 ├── images/
 └── README.md
 ```
-
 ## Author
-**Your Name**
+Arnav Bhayana
